@@ -1,0 +1,63 @@
+/* the UniCredit button of the product page and its dialog (the unicredit plugin) - in the store layer: they adjust
+   the store's side pane and dialogs */
+@layer store {
+
+.side_pane .group.cart_link .module.UniCreditPaymentButton .button {
+    border-color: red;
+    padding:0.2em;
+    height:3.875rem;
+    flex-direction: column;
+}
+
+.side_pane .group.cart_link .module.UniCreditPaymentButton .button SPAN.icon {
+    background-image:url("../images/unicredit-logo.png");
+    background-repeat:no-repeat;
+    background-size:contain;
+    display:block;
+    height:1.5rem;
+    width:100%;
+}
+
+.side_pane .group.cart_link .module.UniCreditPaymentButton .button SPAN.label {
+    font-size:70%;
+    display:block;
+    width:100%;
+    text-align:center;
+    padding:0;
+    margin:0;
+
+}
+
+.side_pane .group.cart_link .module.UniCreditPaymentButton .button SPAN.label:after {
+    content:"";
+}
+
+.side_pane .group.cart_link .module.UniCreditPaymentButton .button:hover {
+    background-color:red;
+    color:white;
+}
+
+.JSONFormDialog[responder="UniCreditProductFormResponder"] {
+
+}
+
+.JSONFormDialog[responder="UniCreditProductFormResponder"] FORM [field="installmentCount"] {
+    display:none;
+}
+
+.JSONFormDialog[responder="UniCreditProductFormResponder"] FORM [field="monthlyPayment"] {
+    display:none;
+}
+
+.JSONFormDialog[responder="UniCreditProductFormResponder"] .notice .item SPAN {
+    font-weight:bold;
+    white-space: nowrap;
+}
+
+.JSONFormDialog[responder="UniCreditProductFormResponder"] .unilogo {
+    text-align:center;
+    display:block;
+    align-self: center;
+}
+
+}

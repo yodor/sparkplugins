@@ -1,0 +1,89 @@
+/* the tbi bank button of the product page and its dialog of schemes (the tbi plugin) - in the store layer: it adjusts
+   the store's side pane */
+@layer store {
+
+/* the store's look of the side pane buttons (the round border, the font), in tbi orange - like the UniCredit button */
+.side_pane .group.cart_link .module.TBIFusionButton .button.tbi {
+    border-color: #f26522;
+    width: 100%;
+    padding: 0.2em;
+    height: 3.875rem;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.2em;
+    background: transparent;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.side_pane .group.cart_link .module.TBIFusionButton .button.tbi:hover,
+.side_pane .group.cart_link .module.TBIFusionButton .button.tbi:focus-visible {
+    background-color: #f26522;
+    color: #ffffff;
+}
+
+.side_pane .group.cart_link .module.TBIFusionButton .button.tbi SPAN {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+    line-height: 1.3;
+}
+
+.side_pane .group.cart_link .module.TBIFusionButton .button.tbi SPAN.label {
+    font-size: 70%;
+}
+
+.side_pane .group.cart_link .module.TBIFusionButton .button.tbi SPAN.label:after {
+    content: "";
+}
+
+.side_pane .group.cart_link .module.TBIFusionButton .button.tbi SPAN.from {
+    font-size: 55%;
+    text-transform: none;
+}
+
+dialog.TBISchemes {
+    max-width: min(32rem, 92vw);
+    border: 1px solid #d0d0d0;
+    border-radius: 0.5em;
+    padding: 1.2em 1.4em;
+}
+
+dialog.TBISchemes::backdrop {
+    background: rgba(0, 0, 0, 0.45);
+}
+
+dialog.TBISchemes h2 {
+    margin: 0 0 0.8em 0;
+    font-size: 1.15em;
+}
+
+dialog.TBISchemes table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+dialog.TBISchemes th,
+dialog.TBISchemes td {
+    padding: 0.4em 0.6em;
+    text-align: right;
+    border-bottom: 1px solid #eeeeee;
+}
+
+dialog.TBISchemes th:first-child,
+dialog.TBISchemes td:first-child {
+    text-align: center;
+}
+
+dialog.TBISchemes .note {
+    font-size: 0.85em;
+    color: #666666;
+}
+
+dialog.TBISchemes form {
+    text-align: right;
+}
+
+}
